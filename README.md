@@ -76,7 +76,7 @@ The project generates the following charts:
 1. Clone this repository
 
    ```bash
-   git clone https://github.com/mohsin-ds/netflix-data-analysis.git
+   git clone https://github.com/mohsin-ds/Netflix-Data-Analysis.git
    cd netflix-data-analysis
    ```
 2. Install dependencies
